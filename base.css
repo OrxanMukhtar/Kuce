@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap');
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+  --z-spotlight: 1000;
+  /* System layers */
+  --z-critical: 2000;
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+:root {
+  --background: #101210; --foreground: #f4f5ed;
+  --surface: #191d19; --surface-foreground: #f4f5ed;
+  --sidebar: #151915; --sidebar-foreground: #f4f5ed;
+  --card: #1b201b; --card-foreground: #f4f5ed;
+  --popup: #222822; --popup-foreground: #f4f5ed;
+  --primary: #c8ff43; --primary-foreground: #101210;
+  --secondary: #252b25; --secondary-foreground: #e6e9df;
+  --accent: #c8ff43; --accent-foreground: #101210;
+  --muted: #252b25; --muted-foreground: #9ca59a;
+  --success: #70db98; --success-foreground: #101210;
+  --error: #ff7777; --error-foreground: #101210;
+  --warning: #ffca69; --warning-foreground: #101210;
+  --info: #83caff; --info-foreground: #101210; --info-hover: #9bd4ff; --info-active: #65b9f5;
+  --border: #303830;
+  --font-family-base: 'Inter', sans-serif; --font-family-display: 'Bricolage Grotesque', sans-serif; --font-family-monospace: 'DM Mono', monospace; --font-family-cursive: cursive;
+  --shadow: 0 8px 28px rgba(0,0,0,.18); --shadow-md: 0 16px 42px rgba(0,0,0,.26); --shadow-lg: 0 24px 64px rgba(0,0,0,.34); --shadow-focus: 0 0 0 3px rgba(200,255,67,.22);
+  --radius-sm: 8px; --radius: 12px; --radius-md: 16px; --radius-lg: 24px; --radius-full: 999px;
+  --animation-duration-fast: 120ms; --animation-duration-normal: 220ms; --animation-duration-slow: 420ms;
+  --chart-color-1: #c8ff43; --chart-color-2: #83caff; --chart-color-3: #ffca69; --chart-color-4: #70db98; --chart-color-5: #c49cff;
+}
+.dark {}
+
+/* Browser reset required outside the Floot runtime. */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#101210}
+button,input,select,textarea{font:inherit}
